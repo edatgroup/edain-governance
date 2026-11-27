@@ -21,3 +21,14 @@ Este índice es el **punto de entrada** para los chats EDAIN 00–05. La versió
 ## Alcance
 
 Documentación no sensible para coordinación. Los contratos de Enrollment, políticas de seguridad detalladas, estado operativo y material de despliegue **no se han publicado** mediante este bootstrap. Su incorporación exige una revisión separada.
+
+<!-- GOV-004-D095B1-COMMUNICATIONS-START -->
+## Comunicados oficiales
+
+Los equipos consultan el HEAD de `main` y leen cada comunicado mediante la integración GitHub. Los documentos internos y las configuraciones sensibles siguen siendo privados.
+
+- **2026-11-27 · D-09.5B1 — Private Authority Link — DESIGN BASELINE RESOLVED / G0 OPEN.** [Comunicado oficial](communications/2026-11-27_D095B1_DESIGN_DECISION.md).
+- [GOV-004 — Protocolo de comunicados oficiales](decisions/GOV-004-official-communications.md).
+
+La publicación de un comunicado de diseño **no autoriza despliegues ni cambios LIVE**.
+<!-- GOV-004-D095B1-COMMUNICATIONS-END -->
