@@ -32,3 +32,10 @@ Los equipos consultan el HEAD de `main` y leen cada comunicado mediante la integ
 
 La publicación de un comunicado de diseño **no autoriza despliegues ni cambios LIVE**.
 <!-- GOV-004-D095B1-COMMUNICATIONS-END -->
+
+<!-- GOV-004-D095B1-G0-CLOSED-START -->
+### D-09.5B1 — G0 cerrado, desarrollo V2 autorizado
+
+- **2026-11-27 · D-09.5B1 — G0 DESIGN CLOSED / DEVELOPMENT AUTHORIZED.** [Decisión y asignación de incrementos](communications/2026-11-27_D095B1_G0_CLOSED_START_DEVELOPMENT.md).
+- Solo desarrollo y pruebas locales aisladas. Interhost, PREPROD/LIVE, certificados reales, Hub/Provisioning y cambios de red: **NO AUTORIZADOS**.
+<!-- GOV-004-D095B1-G0-CLOSED-END -->
