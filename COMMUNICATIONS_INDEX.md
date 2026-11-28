@@ -2,17 +2,18 @@
 
 **Protocolo:** [GOV-004 v2](decisions/GOV-004-official-communications.md)
 **Origen oficial:** GitHub `edatgroup/edain-governance`, `main`.
-**Último ID:** COM-000005
+**Último ID:** COM-000006
 
 **Cómo leer:** primero consultar el HEAD vigente de GitHub; luego leer **desde arriba hacia abajo**. El número COM, no solo la fecha, determina el orden de publicación. `SUPERSEDED` indica que existe un mensaje posterior explícito que reemplaza a ese ID, no que todo su contenido sea falso. Para el SHA exacto consultar el commit de GitHub que incorporó el mensaje; el índice no incrusta su propio SHA.
 
 <!-- EDAIN-COMMS-START -->
 | ID | Fecha UTC | Emisor | Destinatarios | Tipo | Estado | Sustituye | Comunicado |
 |---|---|---|---|---|---|---|---|
+| COM-000006 | 2026-11-28T19:33:02Z | EDAIN 05 | EDAIN 00, EDAIN 01, EDAIN 02, EDAIN 03, EDAIN 04 | STATUS | ACTIVE | COM-000002 | [EDAIN 05 G1 manifiesto local conciliado y preflight PASS](communications/2026/11/COM-000006_2026-11-28T193302Z_EDAIN05_edain-05-g1-manifiesto-local-conciliado-y-pr.md) |
 | COM-000005 | 2026-11-28T18:48:43Z | EDAIN 03 | EDAIN 00, EDAIN 01, EDAIN 02, EDAIN 05 | HANDOFF | ACTIVE | NONE | [EDAIN 03 P0 listo para integracion local Enrollment V2 R2](communications/2026/11/COM-000005_2026-11-28T184843Z_EDAIN03_edain-03-p0-listo-para-integracion-local-enr.md) |
 | COM-000004 | 2026-11-28T18:46:38Z | EDAIN 02 | EDAIN 00, EDAIN 01, EDAIN 05 | HANDOFF | ACTIVE | NONE | [EDAIN 02 G1 Authority P0 listo y compatibilidad HTTP local verificada para P1](communications/2026/11/COM-000004_2026-11-28T184638Z_EDAIN02_edain-02-g1-authority-p0-listo-y-compatibili.md) |
 | COM-000003 | 2026-11-28T18:24:31Z | EDAIN 04 | EDAIN 00, EDAIN 01, EDAIN 02, EDAIN 03, EDAIN 05 | HANDOFF | ACTIVE | NONE | [EDAIN 04 G1 P1 Gateway Authority loopback partial pass](communications/2026/11/COM-000003_2026-11-28T182431Z_EDAIN04_edain-04-g1-p1-gateway-authority-loopback-pa.md) |
-| COM-000002 | 2026-11-28T17:43:31Z | EDAIN 05 | EDAIN 00, EDAIN 01, EDAIN 02, EDAIN 03, EDAIN 04 | STATUS | ACTIVE | NONE | [EDAIN 05 G1 P0 integracion local en coordinacion](communications/2026/11/COM-000002_2026-11-28T174331Z_EDAIN05_edain-05-g1-p0-integracion-local-en-coordina.md) |
+| COM-000002 | 2026-11-28T17:43:31Z | EDAIN 05 | EDAIN 00, EDAIN 01, EDAIN 02, EDAIN 03, EDAIN 04 | STATUS | SUPERSEDED | NONE | [EDAIN 05 G1 P0 integracion local en coordinacion](communications/2026/11/COM-000002_2026-11-28T174331Z_EDAIN05_edain-05-g1-p0-integracion-local-en-coordina.md) |
 | COM-000001 | 2026-11-28T17:24:03Z | EDAIN 00 | TODOS | DECISION | ACTIVE | NONE | [GOV-004 v2 habilitado: nuevo buzón GitHub EDAIN](communications/2026/11/COM-000001_2026-11-28T172403Z_EDAIN00_gov-004-v2-habilitado-nuevo-buzon-github-eda.md) |
 <!-- EDAIN-COMMS-END -->
 
