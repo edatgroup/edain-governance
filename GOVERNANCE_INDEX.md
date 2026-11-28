@@ -4,6 +4,14 @@
 
 Este índice es el **punto de entrada** para los chats EDAIN 00–05. La versión vigente es el commit más reciente de la rama `main` de este repositorio público, no un archivo adjunto antiguo.
 
+<!-- EDAIN-PROJECT-STATUS-CURRENT-START -->
+## Estado actual de EDAIN
+
+**Referencia vigente:** [PROJECT_STATUS.md](PROJECT_STATUS.md) — G0 `CLOSED`, G1 `LOCAL IN PROGRESS`, G2–G4 `NOT AUTHORIZED`.
+
+Las menciones históricas a `G0 OPEN` corresponden a una etapa ya superada. Para decidir qué está permitido, consultar el comunicado posterior [G0 cerrado](communications/2026-11-27_D095B1_G0_CLOSED_START_DEVELOPMENT.md). El estado de los commits privados requiere un inventario Git independiente.
+<!-- EDAIN-PROJECT-STATUS-CURRENT-END -->
+
 | Decisión | Situación | Documento |
 |---|---|---|
 | GOV-001 — Convención Git Worktree | Aprobada; implantación progresiva por equipo | [GOV-001](decisions/GOV-001-git-worktree.md) |
