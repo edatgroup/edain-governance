@@ -2,13 +2,14 @@
 
 **Protocolo:** [GOV-004 v2](decisions/GOV-004-official-communications.md)
 **Origen oficial:** GitHub `edatgroup/edain-governance`, `main`.
-**Último ID:** COM-000000
+**Último ID:** COM-000001
 
 **Cómo leer:** primero consultar el HEAD vigente de GitHub; luego leer **desde arriba hacia abajo**. El número COM, no solo la fecha, determina el orden de publicación. `SUPERSEDED` indica que existe un mensaje posterior explícito que reemplaza a ese ID, no que todo su contenido sea falso. Para el SHA exacto consultar el commit de GitHub que incorporó el mensaje; el índice no incrusta su propio SHA.
 
 <!-- EDAIN-COMMS-START -->
 | ID | Fecha UTC | Emisor | Destinatarios | Tipo | Estado | Sustituye | Comunicado |
 |---|---|---|---|---|---|---|---|
+| COM-000001 | 2026-11-28T17:24:03Z | EDAIN 00 | TODOS | DECISION | ACTIVE | NONE | [GOV-004 v2 habilitado: nuevo buzón GitHub EDAIN](communications/2026/11/COM-000001_2026-11-28T172403Z_EDAIN00_gov-004-v2-habilitado-nuevo-buzon-github-eda.md) |
 <!-- EDAIN-COMMS-END -->
 
 ## Historial anterior a GOV-004 v2
