@@ -1,0 +1,20 @@
+# EDAIN — Buzón cronológico de comunicaciones
+
+**Protocolo:** [GOV-004 v2](decisions/GOV-004-official-communications.md)
+**Origen oficial:** GitHub `edatgroup/edain-governance`, `main`.
+**Último ID:** COM-000000
+
+**Cómo leer:** primero consultar el HEAD vigente de GitHub; luego leer **desde arriba hacia abajo**. El número COM, no solo la fecha, determina el orden de publicación. `SUPERSEDED` indica que existe un mensaje posterior explícito que reemplaza a ese ID, no que todo su contenido sea falso. Para el SHA exacto consultar el commit de GitHub que incorporó el mensaje; el índice no incrusta su propio SHA.
+
+<!-- EDAIN-COMMS-START -->
+| ID | Fecha UTC | Emisor | Destinatarios | Tipo | Estado | Sustituye | Comunicado |
+|---|---|---|---|---|---|---|---|
+<!-- EDAIN-COMMS-END -->
+
+## Historial anterior a GOV-004 v2
+
+- [D-09.5B1 — G0 cerrado y G1 local autorizado](communications/2026-11-27_D095B1_G0_CLOSED_START_DEVELOPMENT.md) **(decisión vigente sobre gates)**.
+- [D-09.5B1 — Diseño anterior con G0 abierto](communications/2026-11-27_D095B1_DESIGN_DECISION.md) **(histórico, sustituido en materia de G0)**.
+- [Estado del proyecto](PROJECT_STATUS.md) — snapshot público; puede ir retrasado respecto a comunicados recientes.
+
+**Importante:** GitHub no notifica directamente a otros chats; cada equipo debe consultar este buzón al continuar su trabajo.

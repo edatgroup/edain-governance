@@ -4,6 +4,14 @@
 
 Este índice es el **punto de entrada** para los chats EDAIN 00–05. La versión vigente es el commit más reciente de la rama `main` de este repositorio público, no un archivo adjunto antiguo.
 
+<!-- EDAIN-COMMS-V2-START -->
+## Canal oficial de comunicaciones — GOV-004 v2
+
+**Buzón cronológico vigente:** [COMMUNICATIONS_INDEX.md](COMMUNICATIONS_INDEX.md) — mensajes más recientes primero, identificados por `COM-000001`, `COM-000002`, ...; consulta el HEAD de GitHub `main` antes de actuar. **GitHub es ahora el origen oficial de comunicaciones**, Gogs privado sigue siendo el origen de ingeniería.
+
+**Regla de autoridad:** los equipos EDAIN 01–05 publican estados y handoffs; únicamente EDAIN 00 emite decisiones vinculantes que cambian contratos, gates o permisos. Los mensajes históricos no sustituyen automáticamente decisiones actuales. [Leer GOV-004 v2](decisions/GOV-004-official-communications.md).
+<!-- EDAIN-COMMS-V2-END -->
+
 <!-- EDAIN-PROJECT-STATUS-CURRENT-START -->
 ## Estado actual de EDAIN
 
