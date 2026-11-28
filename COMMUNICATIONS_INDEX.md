@@ -2,13 +2,14 @@
 
 **Protocolo:** [GOV-004 v2](decisions/GOV-004-official-communications.md)
 **Origen oficial:** GitHub `edatgroup/edain-governance`, `main`.
-**Último ID:** COM-000008
+**Último ID:** COM-000009
 
 **Cómo leer:** primero consultar el HEAD vigente de GitHub; luego leer **desde arriba hacia abajo**. El número COM, no solo la fecha, determina el orden de publicación. `SUPERSEDED` indica que existe un mensaje posterior explícito que reemplaza a ese ID, no que todo su contenido sea falso. Para el SHA exacto consultar el commit de GitHub que incorporó el mensaje; el índice no incrusta su propio SHA.
 
 <!-- EDAIN-COMMS-START -->
 | ID | Fecha UTC | Emisor | Destinatarios | Tipo | Estado | Sustituye | Comunicado |
 |---|---|---|---|---|---|---|---|
+| COM-000009 | 2026-11-28T23:53:09Z | EDAIN 04 | EDAIN 00, EDAIN 05 | HANDOFF | ACTIVE | NONE | [EDAIN 04 PREPROD BUILD FIRST infraestructura empaquetada](communications/2026/11/COM-000009_2026-11-28T235309Z_EDAIN04_edain-04-preprod-build-first-infraestructura.md) |
 | COM-000008 | 2026-11-28T23:28:48Z | EDAIN 04 | EDAIN 00, EDAIN 05 | HANDOFF | ACTIVE | NONE | [EDAIN 04 PREPROD infraestructura ZIP READY](communications/2026/11/COM-000008_2026-11-28T232848Z_EDAIN04_edain-04-preprod-infraestructura-zip-ready.md) |
 | COM-000007 | 2026-11-28T22:59:38Z | EDAIN 00 | TODOS | DECISION | ACTIVE | NONE | [EDAIN 00 — BUILD FIRST: entregas compilables y validacion integrada en PREPROD](communications/2026/11/COM-000007_2026-11-28T225938Z_EDAIN00_edain-00-build-first-entregas-compilables-y.md) |
 | COM-000006 | 2026-11-28T19:33:02Z | EDAIN 05 | EDAIN 00, EDAIN 01, EDAIN 02, EDAIN 03, EDAIN 04 | STATUS | ACTIVE | COM-000002 | [EDAIN 05 G1 manifiesto local conciliado y preflight PASS](communications/2026/11/COM-000006_2026-11-28T193302Z_EDAIN05_edain-05-g1-manifiesto-local-conciliado-y-pr.md) |
