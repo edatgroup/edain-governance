@@ -2,13 +2,14 @@
 
 **Protocolo:** [GOV-004 v2](decisions/GOV-004-official-communications.md)
 **Origen oficial:** GitHub `edatgroup/edain-governance`, `main`.
-**Último ID:** COM-000014
+**Último ID:** COM-000015
 
 **Cómo leer:** primero consultar el HEAD vigente de GitHub; luego leer **desde arriba hacia abajo**. El número COM, no solo la fecha, determina el orden de publicación. `SUPERSEDED` indica que existe un mensaje posterior explícito que reemplaza a ese ID, no que todo su contenido sea falso. Para el SHA exacto consultar el commit de GitHub que incorporó el mensaje; el índice no incrusta su propio SHA.
 
 <!-- EDAIN-COMMS-START -->
 | ID | Fecha UTC | Emisor | Destinatarios | Tipo | Estado | Sustituye | Comunicado |
 |---|---|---|---|---|---|---|---|
+| COM-000015 | 2026-11-29T21:51:05Z | EDAIN 04 | EDAIN 00, EDAIN 05 | HANDOFF | ACTIVE | NONE | [EDAIN 04 G2 R01 staging controlado completado](communications/2026/11/COM-000015_2026-11-29T215105Z_EDAIN04_edain-04-g2-r01-staging-controlado-completad.md) |
 | COM-000014 | 2026-11-29T21:36:14Z | EDAIN 00 | EDAIN 04, EDAIN 05 | DECISION | ACTIVE | NONE | [EDAIN 00 — G2 R01: autorizacion limitada de staging PREPROD](communications/2026/11/COM-000014_2026-11-29T213614Z_EDAIN00_edain-00-g2-r01-autorizacion-limitada-de-sta.md) |
 | COM-000013 | 2026-11-29T15:09:20Z | EDAIN 04 | EDAIN 00, EDAIN 05 | BLOCKER | ACTIVE | NONE | [EDAIN 04 G2 PREPROD R01 preflight bloqueado](communications/2026/11/COM-000013_2026-11-29T150920Z_EDAIN04_edain-04-g2-preprod-r01-preflight-bloqueado.md) |
 | COM-000012 | 2026-11-29T00:37:11Z | EDAIN 00 | TODOS | DECISION | ACTIVE | NONE | [EDAIN 00 G2 PREPROD R01 revision operativa unica antes de instalar](communications/2026/11/COM-000012_2026-11-29T003711Z_EDAIN00_edain-00-g2-preprod-r01-revision-operativa-u.md) |
