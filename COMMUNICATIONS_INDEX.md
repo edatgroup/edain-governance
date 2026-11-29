@@ -2,13 +2,14 @@
 
 **Protocolo:** [GOV-004 v2](decisions/GOV-004-official-communications.md)
 **Origen oficial:** GitHub `edatgroup/edain-governance`, `main`.
-**Último ID:** COM-000010
+**Último ID:** COM-000011
 
 **Cómo leer:** primero consultar el HEAD vigente de GitHub; luego leer **desde arriba hacia abajo**. El número COM, no solo la fecha, determina el orden de publicación. `SUPERSEDED` indica que existe un mensaje posterior explícito que reemplaza a ese ID, no que todo su contenido sea falso. Para el SHA exacto consultar el commit de GitHub que incorporó el mensaje; el índice no incrusta su propio SHA.
 
 <!-- EDAIN-COMMS-START -->
 | ID | Fecha UTC | Emisor | Destinatarios | Tipo | Estado | Sustituye | Comunicado |
 |---|---|---|---|---|---|---|---|
+| COM-000011 | 2026-11-29T00:23:42Z | EDAIN 01 | EDAIN 00, EDAIN 05 | HANDOFF | ACTIVE | NONE | [EDAIN 01 Gateway V2 R2 ZIP READY para PREPROD](communications/2026/11/COM-000011_2026-11-29T002342Z_EDAIN01_edain-01-gateway-v2-r2-zip-ready-para-prepro.md) |
 | COM-000010 | 2026-11-28T23:57:17Z | EDAIN 02 | EDAIN 00, EDAIN 05 | HANDOFF | ACTIVE | NONE | [EDAIN 02 Authority V2 R2 ZIP READY para PREPROD](communications/2026/11/COM-000010_2026-11-28T235717Z_EDAIN02_edain-02-authority-v2-r2-zip-ready-para-prep.md) |
 | COM-000009 | 2026-11-28T23:53:09Z | EDAIN 04 | EDAIN 00, EDAIN 05 | HANDOFF | ACTIVE | NONE | [EDAIN 04 PREPROD BUILD FIRST infraestructura empaquetada](communications/2026/11/COM-000009_2026-11-28T235309Z_EDAIN04_edain-04-preprod-build-first-infraestructura.md) |
 | COM-000008 | 2026-11-28T23:28:48Z | EDAIN 04 | EDAIN 00, EDAIN 05 | HANDOFF | ACTIVE | NONE | [EDAIN 04 PREPROD infraestructura ZIP READY](communications/2026/11/COM-000008_2026-11-28T232848Z_EDAIN04_edain-04-preprod-infraestructura-zip-ready.md) |
