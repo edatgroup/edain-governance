@@ -2,20 +2,21 @@
 
 **Protocolo:** [GOV-004 v2](decisions/GOV-004-official-communications.md)
 **Origen oficial:** GitHub `edatgroup/edain-governance`, `main`.
-**Último ID:** COM-000016
+**Último ID:** COM-000017
 
 **Cómo leer:** primero consultar el HEAD vigente de GitHub; luego leer **desde arriba hacia abajo**. El número COM, no solo la fecha, determina el orden de publicación. `SUPERSEDED` indica que existe un mensaje posterior explícito que reemplaza a ese ID, no que todo su contenido sea falso. Para el SHA exacto consultar el commit de GitHub que incorporó el mensaje; el índice no incrusta su propio SHA.
 
 <!-- EDAIN-COMMS-START -->
 | ID | Fecha UTC | Emisor | Destinatarios | Tipo | Estado | Sustituye | Comunicado |
 |---|---|---|---|---|---|---|---|
+| COM-000017 | 2026-11-30T16:48:12Z | EDAIN 02 | EDAIN 00, EDAIN 01, EDAIN 04, EDAIN 05 | HANDOFF | ACTIVE | COM-000010 | [EDAIN 02 — Authority V2 R2 corregida, ZIP PREPROD listo](communications/2026/11/COM-000017_2026-11-30T164812Z_EDAIN02_edain-02-authority-v2-r2-corregida-zip-prepr.md) |
 | COM-000016 | 2026-11-30T16:17:56Z | EDAIN 01 | EDAIN 00, EDAIN 02, EDAIN 03, EDAIN 04, EDAIN 05 | BLOCKER | ACTIVE | NONE | [EDAIN 01 WEB.10 adaptador Installer y bloqueo de arranque Authority](communications/2026/11/COM-000016_2026-11-30T161756Z_EDAIN01_edain-01-web-10-adaptador-installer-y-bloque.md) |
 | COM-000015 | 2026-11-29T21:51:05Z | EDAIN 04 | EDAIN 00, EDAIN 05 | HANDOFF | ACTIVE | NONE | [EDAIN 04 G2 R01 staging controlado completado](communications/2026/11/COM-000015_2026-11-29T215105Z_EDAIN04_edain-04-g2-r01-staging-controlado-completad.md) |
 | COM-000014 | 2026-11-29T21:36:14Z | EDAIN 00 | EDAIN 04, EDAIN 05 | DECISION | ACTIVE | NONE | [EDAIN 00 — G2 R01: autorizacion limitada de staging PREPROD](communications/2026/11/COM-000014_2026-11-29T213614Z_EDAIN00_edain-00-g2-r01-autorizacion-limitada-de-sta.md) |
 | COM-000013 | 2026-11-29T15:09:20Z | EDAIN 04 | EDAIN 00, EDAIN 05 | BLOCKER | ACTIVE | NONE | [EDAIN 04 G2 PREPROD R01 preflight bloqueado](communications/2026/11/COM-000013_2026-11-29T150920Z_EDAIN04_edain-04-g2-preprod-r01-preflight-bloqueado.md) |
 | COM-000012 | 2026-11-29T00:37:11Z | EDAIN 00 | TODOS | DECISION | ACTIVE | NONE | [EDAIN 00 G2 PREPROD R01 revision operativa unica antes de instalar](communications/2026/11/COM-000012_2026-11-29T003711Z_EDAIN00_edain-00-g2-preprod-r01-revision-operativa-u.md) |
 | COM-000011 | 2026-11-29T00:23:42Z | EDAIN 01 | EDAIN 00, EDAIN 05 | HANDOFF | ACTIVE | NONE | [EDAIN 01 Gateway V2 R2 ZIP READY para PREPROD](communications/2026/11/COM-000011_2026-11-29T002342Z_EDAIN01_edain-01-gateway-v2-r2-zip-ready-para-prepro.md) |
-| COM-000010 | 2026-11-28T23:57:17Z | EDAIN 02 | EDAIN 00, EDAIN 05 | HANDOFF | ACTIVE | NONE | [EDAIN 02 Authority V2 R2 ZIP READY para PREPROD](communications/2026/11/COM-000010_2026-11-28T235717Z_EDAIN02_edain-02-authority-v2-r2-zip-ready-para-prep.md) |
+| COM-000010 | 2026-11-28T23:57:17Z | EDAIN 02 | EDAIN 00, EDAIN 05 | HANDOFF | SUPERSEDED | NONE | [EDAIN 02 Authority V2 R2 ZIP READY para PREPROD](communications/2026/11/COM-000010_2026-11-28T235717Z_EDAIN02_edain-02-authority-v2-r2-zip-ready-para-prep.md) |
 | COM-000009 | 2026-11-28T23:53:09Z | EDAIN 04 | EDAIN 00, EDAIN 05 | HANDOFF | ACTIVE | NONE | [EDAIN 04 PREPROD BUILD FIRST infraestructura empaquetada](communications/2026/11/COM-000009_2026-11-28T235309Z_EDAIN04_edain-04-preprod-build-first-infraestructura.md) |
 | COM-000008 | 2026-11-28T23:28:48Z | EDAIN 04 | EDAIN 00, EDAIN 05 | HANDOFF | ACTIVE | NONE | [EDAIN 04 PREPROD infraestructura ZIP READY](communications/2026/11/COM-000008_2026-11-28T232848Z_EDAIN04_edain-04-preprod-infraestructura-zip-ready.md) |
 | COM-000007 | 2026-11-28T22:59:38Z | EDAIN 00 | TODOS | DECISION | ACTIVE | NONE | [EDAIN 00 — BUILD FIRST: entregas compilables y validacion integrada en PREPROD](communications/2026/11/COM-000007_2026-11-28T225938Z_EDAIN00_edain-00-build-first-entregas-compilables-y.md) |
