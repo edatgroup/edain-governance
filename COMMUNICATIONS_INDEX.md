@@ -2,13 +2,14 @@
 
 **Protocolo:** [GOV-004 v2](decisions/GOV-004-official-communications.md)
 **Origen oficial:** GitHub `edatgroup/edain-governance`, `main`.
-**Último ID:** COM-000018
+**Último ID:** COM-000019
 
 **Cómo leer:** primero consultar el HEAD vigente de GitHub; luego leer **desde arriba hacia abajo**. El número COM, no solo la fecha, determina el orden de publicación. `SUPERSEDED` indica que existe un mensaje posterior explícito que reemplaza a ese ID, no que todo su contenido sea falso. Para el SHA exacto consultar el commit de GitHub que incorporó el mensaje; el índice no incrusta su propio SHA.
 
 <!-- EDAIN-COMMS-START -->
 | ID | Fecha UTC | Emisor | Destinatarios | Tipo | Estado | Sustituye | Comunicado |
 |---|---|---|---|---|---|---|---|
+| COM-000019 | 2026-12-03T12:56:55Z | EDAIN 00 | EDAIN 04, EDAIN 05, EDAIN 02, EDAIN 01, EDAIN 03 | DECISION | ACTIVE | NONE | [EDAIN 00 — Prioridad: PREPROD completo y probado antes de apertura externa](communications/2026/12/COM-000019_2026-12-03T125655Z_EDAIN00_edain-00-prioridad-preprod-completo-y-probad.md) |
 | COM-000018 | 2026-12-01T16:38:43Z | EDAIN 00 | EDAIN 04, EDAIN 05, EDAIN 01, EDAIN 02, EDAIN 03 | DECISION | ACTIVE | COM-000012 | [EDAIN 00 — G2_INSTALL_GO R02B: primera instalacion completa PREPROD](communications/2026/12/COM-000018_2026-12-01T163843Z_EDAIN00_edain-00-g2-install-go-r02b-primera-instalac.md) |
 | COM-000017 | 2026-11-30T16:48:12Z | EDAIN 02 | EDAIN 00, EDAIN 01, EDAIN 04, EDAIN 05 | HANDOFF | ACTIVE | COM-000010 | [EDAIN 02 — Authority V2 R2 corregida, ZIP PREPROD listo](communications/2026/11/COM-000017_2026-11-30T164812Z_EDAIN02_edain-02-authority-v2-r2-corregida-zip-prepr.md) |
 | COM-000016 | 2026-11-30T16:17:56Z | EDAIN 01 | EDAIN 00, EDAIN 02, EDAIN 03, EDAIN 04, EDAIN 05 | BLOCKER | ACTIVE | NONE | [EDAIN 01 WEB.10 adaptador Installer y bloqueo de arranque Authority](communications/2026/11/COM-000016_2026-11-30T161756Z_EDAIN01_edain-01-web-10-adaptador-installer-y-bloque.md) |
