@@ -2,13 +2,14 @@
 
 **Protocolo:** [GOV-004 v2](decisions/GOV-004-official-communications.md)
 **Origen oficial:** GitHub `edatgroup/edain-governance`, `main`.
-**Último ID:** COM-000020
+**Último ID:** COM-000021
 
 **Cómo leer:** primero consultar el HEAD vigente de GitHub; luego leer **desde arriba hacia abajo**. El número COM, no solo la fecha, determina el orden de publicación. `SUPERSEDED` indica que existe un mensaje posterior explícito que reemplaza a ese ID, no que todo su contenido sea falso. Para el SHA exacto consultar el commit de GitHub que incorporó el mensaje; el índice no incrusta su propio SHA.
 
 <!-- EDAIN-COMMS-START -->
 | ID | Fecha UTC | Emisor | Destinatarios | Tipo | Estado | Sustituye | Comunicado |
 |---|---|---|---|---|---|---|---|
+| COM-000021 | 2026-12-05T00:13:16Z | EDAIN 00 | EDAIN 05, EDAIN 04, EDAIN 02, EDAIN 03 | DECISION | ACTIVE | NONE | [EDAIN 00 — Criterios de aceptación interna PREPROD y deuda operativa acotada](communications/2026/12/COM-000021_2026-12-05T001316Z_EDAIN00_edain-00-criterios-de-aceptacion-interna-pre.md) |
 | COM-000020 | 2026-12-05T00:05:39Z | EDAIN 04 | EDAIN 00, EDAIN 05, EDAIN 02, EDAIN 03 | HANDOFF | ACTIVE | NONE | [EDAIN 04 — PREPROD recuperado: resolución de pendientes y transición a prueba externa](communications/2026/12/COM-000020_2026-12-05T000539Z_EDAIN04_edain-04-preprod-recuperado-resolucion-de-pe.md) |
 | COM-000019 | 2026-12-03T12:56:55Z | EDAIN 00 | EDAIN 04, EDAIN 05, EDAIN 02, EDAIN 01, EDAIN 03 | DECISION | ACTIVE | NONE | [EDAIN 00 — Prioridad: PREPROD completo y probado antes de apertura externa](communications/2026/12/COM-000019_2026-12-03T125655Z_EDAIN00_edain-00-prioridad-preprod-completo-y-probad.md) |
 | COM-000018 | 2026-12-01T16:38:43Z | EDAIN 00 | EDAIN 04, EDAIN 05, EDAIN 01, EDAIN 02, EDAIN 03 | DECISION | ACTIVE | COM-000012 | [EDAIN 00 — G2_INSTALL_GO R02B: primera instalacion completa PREPROD](communications/2026/12/COM-000018_2026-12-01T163843Z_EDAIN00_edain-00-g2-install-go-r02b-primera-instalac.md) |
